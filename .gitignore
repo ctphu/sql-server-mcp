@@ -150,3 +150,5 @@ CLAUDE.local.md
 # Local MCP client configs (may hold credentials); copy .vscode/mcp.example.json
 .vscode/mcp.json
 .vscode/mcp.json.*
+publish*
+.agents/handoff.md
